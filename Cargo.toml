@@ -1,0 +1,18 @@
+[package]
+name = "ara1099"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1099 Physical World Supreme Central - catalog and hub of the ARA 10xx family, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1099"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1099"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
